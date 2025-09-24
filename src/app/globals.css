@@ -8,7 +8,7 @@ body {
 
 @layer base {
   :root {
-    --background: 0 0% 94.1%;
+    --background: 0 0% 100%;
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
     --card-foreground: 222 47% 11%;
@@ -80,5 +80,8 @@ body {
   body {
     @apply bg-background text-foreground;
     scroll-behavior: smooth;
+  }
+  .container {
+      margin: 0 auto;
   }
 }

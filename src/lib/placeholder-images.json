@@ -3,19 +3,19 @@
     {
       "id": "hero-1",
       "description": "Modern living room with a large sofa and artistic decor",
-      "imageUrl": "https://images.unsplash.com/photo-1554995207-c18c203602cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc1ODY4NjQ4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1554995207-c18c203602cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc1ODY4NjQ4OXww&ixlib=rb-4.1.0&q=80&w=1920",
       "imageHint": "living room"
     },
     {
       "id": "hero-2",
       "description": "Elegant kitchen with marble countertops and minimalist design",
-      "imageUrl": "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4NzI5MjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4NzI5MjI0fDA&ixlib=rb-4.1.0&q=80&w=1920",
       "imageHint": "kitchen interior"
     },
     {
       "id": "hero-3",
       "description": "Cozy bedroom with a view of the city",
-      "imageUrl": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWRyb29tJTIwZGVzaWdufGVufDB8fHx8MTc1ODY2NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWRyb29tJTIwZGVzaWdufGVufDB8fHx8MTc1ODY2NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1920",
       "imageHint": "bedroom design"
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": "project-3",
       "description": "Chic boutique hotel room",
-      "imageUrl": "https://images.unsplash.com/photo-1576354302919-96748cb8299e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzU4NzIxMjkzfDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1576354302919-96748cb8299e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzU4NzIxMjkzfDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "hotel room"
     },
     {
@@ -97,6 +97,24 @@
       "imageHint": "cafe interior"
     },
     {
+      "id": "project-7",
+      "description": "Spacious urban loft apartment with large windows",
+      "imageUrl": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1cmJhbiUyMGxvZnR8ZW58MHx8fHwxNzU4ODQ1MDI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban loft"
+    },
+    {
+      "id": "project-8",
+      "description": "Elegant and welcoming boutique hotel lobby",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3V0aXF1ZSUyMGhvdGVsfGVufDB8fHx8MTc1ODg0NTExNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boutique hotel"
+    },
+    {
+      "id": "project-9",
+      "description": "Sleek and modern kitchen with high-end appliances",
+      "imageUrl": "https://images.unsplash.com/photo-1556911220-bff31c812dba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc1ODg0NTIwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
       "id": "avatar-1",
       "description": "Portrait of a smiling customer",
       "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2OTE2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -111,7 +129,7 @@
     {
       "id": "avatar-3",
       "description": "Portrait of a happy homeowner",
-      "imageUrl": "https://images.unsplash.com/photo-1597509288493-c1fff98a4bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob21lb3duZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg4NDQxNDV8MA&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1597509288493-c1fff98a4bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob21lb3duZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg4NDQxNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "homeowner portrait"
     }
   ]

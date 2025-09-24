@@ -30,7 +30,7 @@ export function Hero({ data }: { data: HeroData }) {
         >
         <CarouselContent className="h-full">
           {data.slides.map((slide, index) => (
-            <CarouselItem key={index} className="h-full">
+            <CarouselItem key={index} className="h-full pl-0">
               <div className="relative w-full h-full">
                 <Image
                   src={slide.image.imageUrl}
