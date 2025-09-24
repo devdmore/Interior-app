@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Modern living room with a large sofa and artistic decor",
+      "imageUrl": "https://images.unsplash.com/photo-1554995207-c18c203602cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc1ODY4NjQ4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "hero-2",
+      "description": "Elegant kitchen with marble countertops and minimalist design",
+      "imageUrl": "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4NzI5MjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen interior"
+    },
+    {
+      "id": "hero-3",
+      "description": "Cozy bedroom with a view of the city",
+      "imageUrl": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWRyb29tJTIwZGVzaWdufGVufDB8fHx8MTc1ODY2NzM5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bedroom design"
+    },
+    {
+      "id": "about-us",
+      "description": "A team of interior designers collaborating in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzaWduJTIwdGVhbXxlbnwwfHx8fDE3NTg2OTAwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design team"
+    },
+    {
+      "id": "service-residential",
+      "description": "A stylish and comfortable residential living area",
+      "imageUrl": "https://images.unsplash.com/photo-1748052132244-a606bf5466fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXNpZGVudGlhbCUyMGludGVyaW9yfGVufDB8fHx8MTc1ODY4MDAwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "residential interior"
+    },
+    {
+      "id": "service-commercial",
+      "description": "A modern and professional office workspace",
+      "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwb2ZmaWNlfGVufDB8fHx8MTc1ODc0NDczMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "commercial office"
+    },
+    {
+      "id": "service-hospitality",
+      "description": "A luxurious hotel lobby with elegant furniture",
+      "imageUrl": "https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3RlbCUyMGxvYmJ5fGVufDB8fHx8MTc1ODcwMTU4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel lobby"
+    },
+    {
+      "id": "project-1",
+      "description": "Luxury apartment living room",
+      "imageUrl": "https://images.unsplash.com/photo-1714153542012-6164546db890?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcGFydG1lbnQlMjBsaXZpbmd8ZW58MHx8fHwxNzU4NzI4NjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment living"
+    },
+    {
+      "id": "project-2",
+      "description": "Minimalist corporate boardroom",
+      "imageUrl": "https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3Jwb3JhdGUlMjBib2FyZHJvb218ZW58MHx8fHwxNzU4NzE1NTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate boardroom"
+    },
+    {
+      "id": "project-3",
+      "description": "Chic boutique hotel room",
+      "imageUrl": "https://images.unsplash.com/photo-1576354302919-96748cb8299e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzU4NzIxMjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "project-4",
+      "description": "Modern open-plan kitchen and dining",
+      "imageUrl": "https://images.unsplash.com/photo-1613685303213-1f646ca61306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxraXRjaGVuJTIwZGluaW5nfGVufDB8fHx8MTc1ODc0NDczMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen dining"
+    },
+    {
+      "id": "project-5",
+      "description": "Creative agency open office space",
+      "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjcmVhdGl2ZSUyMG9mZmljZXxlbnwwfHx8fDE3NTg3MjA2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative office"
+    },
+    {
+      "id": "project-6",
+      "description": "Cozy cafe interior with wooden furniture",
+      "imageUrl": "https://images.unsplash.com/photo-1669295987842-53270c972055?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4Njg4ODcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe interior"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Portrait of a smiling customer",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg2OTE2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Portrait of a satisfied client",
+      "imageUrl": "https://images.unsplash.com/photo-1574641264510-d656942d6380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGllbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3MjIyNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "client portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Portrait of a happy homeowner",
+      "imageUrl": "https://images.unsplash.com/photo-1597509288493-c1fff98a4bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob21lb3duZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3NDQ3MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "homeowner portrait"
+    }
+  ]
 }
