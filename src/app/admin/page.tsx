@@ -64,7 +64,7 @@ export default function AdminDashboardPage() {
             <CardTitle>Welcome to Your CMS</CardTitle>
             <CardDescription>
               You can manage all aspects of your Karni Interior website from this dashboard.
-              Use the navigation on the left to edit content, manage projects, and control user access.
+              Use the navigation on the left to edit content, manage projects, and view site analytics.
             </CardDescription>
           </CardHeader>
           <CardContent>

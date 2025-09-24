@@ -18,7 +18,7 @@ export function About({ data }: { data: AboutData }) {
               data-ai-hint={data.image.imageHint}
             />
           </div>
-          <div className="space-y-6">
+          <div className="space-y-6 text-center md:text-left">
             <div className="space-y-2">
               <p className="font-semibold tracking-wide text-primary uppercase">{data.subtitle}</p>
               <h2 className="text-3xl font-bold tracking-tight md:text-4xl font-headline">{data.title}</h2>

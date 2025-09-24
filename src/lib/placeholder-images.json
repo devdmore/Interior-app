@@ -37,10 +37,28 @@
       "imageHint": "commercial office"
     },
     {
+      "id": "service-corporate",
+      "description": "A professional corporate meeting room",
+      "imageUrl": "https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3Jwb3JhdGUlMjBib2FyZHJvb218ZW58MHx8fHwxNzU4NzE1NTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate interior"
+    },
+    {
       "id": "service-hospitality",
       "description": "A luxurious hotel lobby with elegant furniture",
       "imageUrl": "https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3RlbCUyMGxvYmJ5fGVufDB8fHx8MTc1ODcwMTU4MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "hotel lobby"
+    },
+    {
+      "id": "service-exterior",
+      "description": "A modern house exterior with a beautiful garden",
+      "imageUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob3VzZSUyMGV4dGVyaW9yfGVufDB8fHx8MTc1ODg0MzU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house exterior"
+    },
+    {
+      "id": "service-3d",
+      "description": "A 3D rendering of a modern living room",
+      "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGRlc2lnbiUyMHJlbmRlcmluZ3xlbnwwfHx8fDE3NTg4NDM4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "3d rendering"
     },
     {
       "id": "project-1",
@@ -57,7 +75,7 @@
     {
       "id": "project-3",
       "description": "Chic boutique hotel room",
-      "imageUrl": "https://images.unsplash.com/photo-1576354302919-96748cb8299e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzU4NzIxMjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1576354302919-96748cb8299e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzU4NzIxMjkzfDA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "hotel room"
     },
     {
@@ -69,13 +87,13 @@
     {
       "id": "project-5",
       "description": "Creative agency open office space",
-      "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjcmVhdGl2ZSUyMG9mZmljZXxlbnwwfHx8fDE3NTg3MjA2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjcmVhdGl2ZSUyMG9mZmljZXxlbnwwfHx8fDE3NTg3MjA2MTZ8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "creative office"
     },
     {
       "id": "project-6",
       "description": "Cozy cafe interior with wooden furniture",
-      "imageUrl": "https://images.unsplash.com/photo-1669295987842-53270c972055?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4Njg4ODcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1669295987842-53270c972055?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU4Njg4ODcyfDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "cafe interior"
     },
     {
@@ -87,13 +105,13 @@
     {
       "id": "avatar-2",
       "description": "Portrait of a satisfied client",
-      "imageUrl": "https://images.unsplash.com/photo-1574641264510-d656942d6380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGllbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3MjIyNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1574641264510-d656942d6380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGllbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3MjIyNDl8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "client portrait"
     },
     {
       "id": "avatar-3",
       "description": "Portrait of a happy homeowner",
-      "imageUrl": "https://images.unsplash.com/photo-1597509288493-c1fff98a4bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob21lb3duZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3NDQ3MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1597509288493-c1fff98a4bd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob21lb3duZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg4NDQxNDV8MA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "homeowner portrait"
     }
   ]
