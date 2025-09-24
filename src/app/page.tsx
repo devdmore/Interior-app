@@ -16,7 +16,7 @@ export default function HomePage() {
         <Hero data={siteConfig.hero} />
         <About data={siteConfig.about} />
         <Services data={siteConfig.services} />
-        <Projects data={site-config.projects} />
+        <Projects data={siteConfig.projects} />
         <Testimonials data={siteConfig.testimonials} />
         <Contact data={siteConfig.contact} />
       </main>
