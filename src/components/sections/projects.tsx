@@ -16,7 +16,7 @@ export function Projects({ data }: { data: ProjectsData }) {
           {data.items.map((project) => (
             <Card key={project.id} className="overflow-hidden group">
               <CardContent className="p-0">
-                <div className="relative w-full aspect-w-4 aspect-h-3">
+                <div className="relative w-full aspect-w-4 aspect-h-3 min-h-[300px]">
                   <Image
                     src={project.image.imageUrl}
                     alt={project.image.description}

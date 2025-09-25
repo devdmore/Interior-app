@@ -81,6 +81,42 @@ export const siteConfig: SiteConfig = {
       },
     ],
   },
+  whyChooseUs: {
+    title: 'Why Choose Us',
+    subtitle: 'Our Commitment to You',
+    items: [
+      {
+        title: 'Creative Ideas',
+        description: 'We bring fresh and innovative ideas to every project, ensuring your space is unique and inspiring.',
+        icon: 'Lightbulb',
+      },
+      {
+        title: 'Best Materials',
+        description: 'We use only the highest quality materials to ensure a luxurious and long-lasting finish.',
+        icon: 'ShieldCheck',
+      },
+      {
+        title: 'Professional Team',
+        description: 'Our team of experienced designers and craftsmen are dedicated to delivering excellence.',
+        icon: 'Users',
+      },
+      {
+        title: 'Reasonable Cost',
+        description: 'We offer competitive pricing without compromising on quality or design.',
+        icon: 'DollarSign',
+      },
+      {
+        title: '100% Satisfaction',
+        description: 'Your satisfaction is our top priority, and we work tirelessly to exceed your expectations.',
+        icon: 'ThumbsUp',
+      },
+      {
+        title: '24/7 Support',
+        description: 'We are always here to help, providing ongoing support whenever you need it.',
+        icon: 'Clock',
+      },
+    ],
+  },
   projects: {
     title: 'Our Latest Projects',
     subtitle: 'Our Portfolio',
@@ -116,6 +152,18 @@ export const siteConfig: SiteConfig = {
         quote: 'Our hotel lobby and rooms look absolutely amazing, all thanks to Karni Interior. Their design has significantly enhanced our guests\' experience.',
         name: 'Anjali Mehta',
         role: 'Hotel Manager',
+        avatar: findImage('avatar-3'),
+      },
+      {
+        quote: 'The team at Karni Interior delivered a stunning design for our new office. They perfectly captured our brand\'s essence and created a vibrant, functional workspace.',
+        name: 'Hitesh Thakur',
+        role: 'Manager, Thakur Enterprises',
+        avatar: findImage('avatar-2'),
+      },
+      {
+        quote: 'Our hotel lobby and rooms look absolutely amazing, all thanks to Karni Interior. Their design has significantly enhanced our guests\' experience.',
+        name: 'Rajesh Mehta',
+        role: 'Hotel Business Manager',
         avatar: findImage('avatar-3'),
       },
     ],

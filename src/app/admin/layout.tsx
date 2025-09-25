@@ -11,6 +11,7 @@ import {
   FileText,
   Users,
   LogOut,
+  Menu
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -64,7 +65,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           <div className="flex h-14 items-center border-b px-4 lg:h-[60px] lg:px-6">
             <Logo />
           </div>
-          <nav className="grid items-start flex-1 px-2 text-sm font-medium lg:px-4">
+          <nav className="grid items-start px-2 text-sm font-medium lg:px-4">
             {navContent}
           </nav>
         </div>
